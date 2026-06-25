@@ -1,0 +1,51 @@
+Name,Skills,Experience,Education
+Candidate_1,"python, pandas",3.5,
+Candidate_2,"python, pandas",8.0,Bachelor
+Candidate_3,,1.0,Bachelor
+Candidate_4,"python, pandas",5.0,PhD
+Candidate_5,,,Bachelor
+Candidate_6,"python, sql, numpy",5.0,Bachelor
+Candidate_7,"python, pandas",,Bachelor
+Candidate_8,"python, pandas",5.0,Master
+Candidate_9,"python, sql, numpy",8.0,Master
+Candidate_10,,3.5,
+Candidate_11,"html, css",,
+Candidate_12,"python, sql, numpy",,PhD
+Candidate_13,"java, c++",3.5,PhD
+Candidate_14,"aws, docker",3.5,Master
+Candidate_15,"java, c++",8.0,
+Candidate_16,"python, pandas",3.5,PhD
+Candidate_17,"python, sql, numpy",1.0,Bachelor
+Candidate_18,"aws, docker",5.0,PhD
+Candidate_19,,8.0,
+Candidate_20,"python, pandas",1.0,
+Candidate_21,"python, sql, numpy",5.0,
+Candidate_22,,3.5,PhD
+Candidate_23,"html, css",1.0,
+Candidate_24,"python, pandas",8.0,Bachelor
+Candidate_25,"java, c++",5.0,Master
+Candidate_26,"python, pandas",3.5,
+Candidate_27,"java, c++",5.0,PhD
+Candidate_28,,,
+Candidate_29,"html, css",3.5,Bachelor
+Candidate_30,"html, css",8.0,Master
+Candidate_31,"python, pandas",,Bachelor
+Candidate_32,"python, sql, numpy",8.0,PhD
+Candidate_33,"python, sql, numpy",,Master
+Candidate_34,,8.0,Bachelor
+Candidate_35,"aws, docker",8.0,Master
+Candidate_36,"aws, docker",3.5,Bachelor
+Candidate_37,"python, sql, numpy",5.0,PhD
+Candidate_38,"python, pandas",8.0,Master
+Candidate_39,"aws, docker",3.5,PhD
+Candidate_40,,3.5,Master
+Candidate_41,"aws, docker",,PhD
+Candidate_42,"java, c++",8.0,
+Candidate_43,"java, c++",3.5,PhD
+Candidate_44,,1.0,
+Candidate_45,,1.0,
+Candidate_46,,1.0,Master
+Candidate_47,"python, sql, numpy",3.5,Bachelor
+Candidate_48,"python, sql, numpy",3.5,Master
+Candidate_49,"python, pandas",3.5,PhD
+Candidate_50,"python, pandas",3.5,Master

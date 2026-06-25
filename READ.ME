@@ -1,0 +1,52 @@
+# AI-Powered Resume Screening System
+
+A robust, full-stack resume screening application built in Python. This system automates the applicant tracking process by ingesting raw resume data, cleaning it, and mathematically ranking candidates against dynamic job requirements. It features a high-performance mathematical backend paired with a reactive, user-friendly web interface.
+
+# Core Features
+Interactive Web Interface: Built with Streamlit, providing a modern frontend for HR personnel to input job requirements and view real-time candidate rankings without touching code.
+Vectorized Mathematical Scoring: Utilizes NumPy to bypass slow iterative loops, performing high-speed scalar multiplication to calculate weighted scores for skills, experience, and education simultaneously.
+Strict OOP Architecture: Built using Encapsulation and modularity. Data logic, parsing, and mathematical calculations are separated into distinct, maintainable classes.
+Data Sanitization: Leverages Pandas to ingest raw CSV data, natively handle missing variables (NaNs), and clean text before passing it to the scoring engine.
+One-Click Export: Automatically generates a downloadable `shortlisted_candidates.csv` directly from the browser for immediate review.
+Automated Quality Assurance: Includes automated tests using Python's `unittest` framework to mathematically guarantee the integrity of the backend scoring engine.
+
+
+
+# Project Architecture
+
+```text
+├── data/
+│   └── resumes.csv                # Raw applicant dataset
+├── app.py                         # Streamlit Web UI and frontend orchestrator
+├── calculator.py                  # NumPy vectorized scoring engine
+├── main.py                        # Alternative CLI entry point
+├── models.py                      # OOP data models (Job, Candidate)
+├── resume_parser.py               # Pandas data ingestion and cleaning
+├── system.py                      # Screening logic and Pandas DataFrame ranking
+├── test_logic.py                  # Automated unit tests for mathematical accuracy
+└── README.md
+
+Installation
+1. Clone the repository
+
+git clone [https://github.com/YourUsername/Resume-Screening-System.git](https://github.com/YourUsername/Resume-Screening-System.git)
+cd Resume-Screening-System
+
+2. Install dependencies
+
+Ensure you have the required libraries installed. (Note: specific versions of PyArrow and NumPy are required for Windows stability).
+
+pip install pandas numpy==1.26.4 streamlit pyarrow==14.0.1
+
+3. Usage
+To launch the web application, do not run the script via standard Python. Start the Streamlit server from your terminal:
+
+streamlit run app.py
+
+The application will automatically open in your default web browser at http://localhost:8501. From there, you can input your target job title, required skills, and minimum experience, then click "Run Screening" to view and download the results.
+
+4. Running the Unit Tests
+To ensure the backend scoring engine has not been compromised and calculates weights perfectly, run the test suite:
+
+python test_logic.py
+Expected Output: ... OK (indicating all mathematical assertions passed).
